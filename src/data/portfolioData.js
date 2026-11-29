@@ -9,7 +9,7 @@ export const personalInfo = {
   phone: '+917643976071',
   github: 'https://github.com/VISHALVISHAL29',
   githubRepos: 'https://github.com/VISHALVISHAL29?tab=repositories',
-  linkedin: 'https://www.linkedin.com',
+  linkedin: 'https://www.linkedin.com/in/vishal-bhartdwaj-b046a2247',
   location: 'India',
 };
 
